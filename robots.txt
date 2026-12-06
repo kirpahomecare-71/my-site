@@ -3,6 +3,7 @@ Allow: /
 
 # Disallow system directories
 Disallow: /.git/
+Disallow: /brand/
 
 # Sitemap location
 Sitemap: https://kirpahomecare.ca/sitemap.xml
